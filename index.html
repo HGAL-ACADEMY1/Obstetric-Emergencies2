@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obstetric Emergencies (Part 2) - HGAL Academy</title>
+    
+    <!-- Google Fonts: Merriweather -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        /* Custom Base Styles */
+        body {
+            background: linear-gradient(180deg, #1a1a1a 0%, #0d0d0d 100%);
+            color: #e5e5e5;
+            font-family: 'Merriweather', serif;
+            font-size: 26px; /* Explicit request */
+            line-height: 1.8;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        /* Scroll Progress Bar */
+        #progress-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 6px;
+            background: rgba(255, 255, 255, 0.1);
+            z-index: 50;
+        }
+        #progress-bar {
+            height: 100%;
+            background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+            width: 0%;
+            transition: width 0.1s ease-out;
+        }
+
+        /* Animation Classes */
+        .reveal-text {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .reveal-text.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Typography Tweaks */
+        h1, h2, h3 {
+            color: #ffffff;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+        
+        .highlight {
+            color: #93c5fd; /* Soft Blue */
+            font-weight: 700;
+        }
+
+        .warning {
+            color: #fca5a5; /* Soft Red */
+            font-weight: 700;
+        }
+
+        .concept {
+            color: #fde047; /* Soft Yellow */
+            font-style: italic;
+        }
+
+        /* Button Pulse Animation */
+        @keyframes pulse-glow {
+            0%, 100% { box-shadow: 0 0 10px rgba(59, 130, 246, 0.5); transform: scale(1); }
+            50% { box-shadow: 0 0 25px rgba(59, 130, 246, 0.8); transform: scale(1.05); }
+        }
+
+        .vip-btn {
+            animation: pulse-glow 2s infinite;
+        }
+
+        /* Custom Scrollbar for Chrome/Safari */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1a1a1a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #4b5563;
+            border-radius: 5px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #6b7280;
+        }
+    </style>
+</head>
+<body class="min-h-screen pb-20">
+
+    <!-- Scroll Progress Bar -->
+    <div id="progress-container">
+        <div id="progress-bar"></div>
+    </div>
+
+    <!-- Main Content Container -->
+    <div class="max-w-3xl mx-auto px-6 pt-12 md:pt-20">
+
+        <!-- Logo Section -->
+        <div class="flex justify-center mb-16 reveal-text active">
+            <img src="https://i.imgur.com/eP0BFrd.png" alt="HGAL Academy Logo" style="width: 350px; height: auto;">
+        </div>
+
+        <!-- Intro -->
+        <div class="space-y-8">
+            <p class="reveal-text">
+                Welcome to this lecture! 👋
+            </p>
+            <p class="reveal-text">
+                Right now, we are going to dive deep into a very critical topic: <span class="highlight">Obstetric Emergencies (Part 2)</span>. 
+            </p>
+            <p class="reveal-text">
+                In previous sessions, we covered some basics, but in this session, we need to focus on situations that require immediate, calm, and skilled action to save both the mother and the baby. 👩‍🍼
+            </p>
+            <p class="reveal-text">
+                So, get comfortable, clear your mind, and let's explore these conditions step-by-step. 🚀
+            </p>
+        </div>
+
+        <!-- SPACER -->
+        <div class="h-24"></div>
+
+        <!-- TOPIC 1: OBSTRUCTED LABOUR -->
+        <div class="space-y-8">
+            <h2 class="text-4xl mb-6 text-blue-400 reveal-text">1. Obstructed Labour</h2>
+
+            <p class="reveal-text">
+                Let's start with <span class="highlight">Obstructed Labour</span>.
+            </p>
+
+            <p class="reveal-text">
+                Imagine trying to push a large object through a small door. No matter how hard you push, if the object is bigger than the door frame, it simply won't go through. 🚪
+            </p>
+            
+            <p class="reveal-text">
+                That is exactly what happens here. Labour is said to be obstructed when there is <span class="warning">no advancement of the presenting part</span> (usually the baby's head) despite strong uterine contractions.
+            </p>
+
+            <p class="reveal-text">
+                Usually, this blockage happens at the brim of the pelvis (the entrance), but it can also occur at the outlet or result in what we call a <span class="concept">deep transverse arrest</span>, especially if the mother has an android (heart-shaped) pelvis.
+            </p>
+
+            <p class="reveal-text">
+                Okay, let's now move on to why this happens. 👇
+            </p>
+
+            <h3 class="text-2xl mt-12 mb-4 text-gray-400 reveal-text">Causes</h3>
+            
+            <p class="reveal-text">
+                There are several reasons why the baby might get stuck:
+            </p>
+
+            <ul class="list-none space-y-4 reveal-text">
+                <li>🔹 <span class="highlight">CPD (Cephalo-Pelvic Disproportion):</span> This just means the baby's head is too big for the mother's pelvis.</li>
+                <li>🔹 <span class="highlight">Deep Transverse Arrest:</span> The head gets stuck sideways.</li>
+                <li>🔹 <span class="highlight">Fetal Abnormalities:</span> For example, a hydrocephalic fetus (water on the brain making the head large), or locked twins (where their chins get hooked together).</li>
+                <li>🔹 <span class="highlight">Mal-presentation:</span> The baby is coming in a difficult position.</li>
+                <li>🔹 <span class="highlight">Pelvic Tumours:</span> Growths blocking the way.</li>
+            </ul>
+
+            <h3 class="text-2xl mt-12 mb-4 text-gray-400 reveal-text">Signs & Symptoms (S & S)</h3>
+            
+            <p class="reveal-text">
+                How do we know this is happening? We look for early signs and late signs.
+            </p>
+
+            <p class="reveal-text">
+                <span class="highlight">Early Signs:</span><br>
+                You will notice non-engagement of the head despite contractions. The cervix will also dilate very slowly. It feels like things just aren't moving forward. 🛑
+            </p>
+
+            <p class="reveal-text">
+                <span class="highlight">Late Signs (Danger Zone):</span><br>
+                If we don't catch it early, the mother becomes dehydrated and develops Ketosis. She will be in <span class="warning">severe pain</span>. Her pulse will become rapid, and her urine will be low in volume and very concentrated.
+            </p>
+
+            <p class="reveal-text">
+                The baby will show signs of <span class="warning">Fetal Distress</span>. 💔
+            </p>
+
+            <p class="reveal-text">
+                Physically, you might see <span class="concept">Tonic contraction</span> of the uterus. A very specific sign is <span class="highlight">Bandl’s Ring</span>—this is a groove that appears across the abdomen, showing the separation between the upper and lower uterine segments.
+            </p>
+
+            <p class="reveal-text">
+                Upon examination, the vagina feels hot and dry. The presenting part is still high, but you might feel excessive moulding (the baby's skull bones overlapping) and a large <span class="concept">caput succedaneum</span> (swelling on the baby's scalp).
+            </p>
+
+            <h3 class="text-2xl mt-12 mb-4 text-gray-400 reveal-text">Management</h3>
+            
+            <p class="reveal-text">
+                So, what do we do? We need to act fast! 🚑
+            </p>
+
+            <p class="reveal-text">
+                1️⃣ Start an <strong>I.V. infusion</strong> to correct that dehydration.<br>
+                2️⃣ Administer <strong>Antibiotics</strong> to prevent infection.<br>
+                3️⃣ Depending on the situation, we may need to <strong>rotate and deliver</strong> using forceps or vacuum.<br>
+                4️⃣ Often, a <strong>Caesarean Section (C/S)</strong> is the safest route.<br>
+                5️⃣ Once the baby is out, be ready to <strong>resuscitate</strong> the asphyxiated baby immediately.
+            </p>
+
+            <h3 class="text-2xl mt-12 mb-4 text-gray-400 reveal-text">Complications</h3>
+            
+            <p class="reveal-text">
+                If not handled correctly, things can go wrong.
+            </p>
+            <p class="reveal-text">
+                👩 <span class="highlight">Maternal:</span> Infection, injuries to the bladder, ruptured uterus (which we will discuss next), hemorrhage, or even maternal death.<br><br>
+                👶 <span class="highlight">Fetal:</span> Hypoxia (lack of oxygen), stillbirth, permanent brain damage, intracranial hemorrhage, or neonatal pneumonia.
+            </p>
+
+            <h3 class="text-2xl mt-12 mb-4 text-gray-400 reveal-text">Prevention</h3>
+            
+            <p class="reveal-text">
+                Prevention is always better than cure! ✅
+            </p>
+            <p class="reveal-text">
+                We must take a proper history of previous deliveries (e.g., prolonged labour, big babies). We need to correct mal-presentations early and do a thorough pelvic assessment at 36 weeks.
+            </p>
+            <p class="reveal-text">
+                During labour, carefully monitor the descent of the baby. And finally, use timely medical aids like a C-section if things aren't progressing.
+            </p>
+        </div>
+
+        <!-- SPACER -->
+        <div class="h-24"></div>
+
+        <!-- TOPIC 2: RUPTURE OF UTERUS -->
+        <div class="space-y-8">
+            <p class="reveal-text text-gray-500 italic">
+                Now that we understand Obstructed Labour, let's talk about one of its most dangerous consequences...
+            </p>
+
+            <h2 class="text-4xl mb-6 text-blue-400 reveal-text">2. Rupture of Uterus</h2>
+
+            <p class="reveal-text">
+                <span class="warning">Rupture of the uterus</span> is a very serious obstetric accident. It is sadly common in developing countries where antenatal care might be poor. 🏥
+            </p>
+            <p class="reveal-text">
+                It is often encountered in women of <span class="highlight">high parity</span> (women who have had many babies).
+            </p>
+            <p class="reveal-text">
+                The rupture can be <strong>Complete</strong> or <strong>Incomplete</strong>. An <em>Incomplete</em> rupture does not break through the peritoneal covering of the uterus. However, a <em>Complete</em> rupture tears through all the uterine muscle layers.
+            </p>
+
+            <h3 class="text-2xl mt-12 mb-4 text-gray-400 reveal-text">Causes</h3>
+            <p class="reveal-text">
+                Why does the uterus tear?
+            </p>
+            <ul class="list-none space-y-4 reveal-text">
+                <li>💥 <span class="highlight">Obstructed Labour:</span> As we just discussed (CPD, mal-presentation).</li>
+                <li>💥 <span class="highlight">High Parity:</span> The muscles are weaker.</li>
+                <li>💥 <span class="highlight">Previous Trauma:</span> Old scars from C-sections, Myomectomy (fibroid removal), or D&C.</li>
+                <li>💥 <span class="highlight">Difficult Manipulation:</span> Like the Harrison maneuver or difficult instrument usage.</li>
+                <li>💥 <span class="highlight">Instrumental Delivery:</span> Forceps, vacuum, or destructive operations like craniotomy.</li>
+                <li>💥 <span class="highlight">Abuse of Drugs:</span> Specifically Oxytocic drugs (which make the womb contract), especially if there is a previous scar.</li>
+            </ul>
+
+            <h3 class="text-2xl mt-12 mb-4 text-gray-400 reveal-text">Clinical Features</h3>
+            <p class="reveal-text">
+                This usually happens in the last four weeks of pregnancy (if there's a previous scar) or during the early stage of labour.
+            </p>
+            <p class="reveal-text">
+                Sometimes, it is a <span class="concept">"Silent Rupture"</span>—meaning the symptoms aren't dramatic. But usually, look out for:
+            </p>
+            <p class="reveal-text">
+                🔻 Low abdominal pain accompanied by vaginal bleeding.<br>
+                🔻 The patient feels faint and goes into <span class="warning">severe shock</span>.<br>
+                🔻 Cold and clammy skin.<br>
+                🔻 Low Blood Pressure, with a rapid and thready pulse.
+            </p>
+            <p class="reveal-text">
+                Here is a key sign: <strong>Contractions and abdominal pain cease immediately</strong> as soon as the fetus is pushed out of the womb and into the peritoneal cavity (the belly space). It feels like a sudden "relief" of pressure, but it is actually a disaster. 😱
+            </p>
+            <p class="reveal-text">
+                On palpation (feeling the tummy), there is tender area. You can feel fetal parts easily (because they aren't inside the womb anymore), and fetal movements and heart sounds stop.
+            </p>
+
+            <h3 class="text-2xl mt-12 mb-4 text-gray-400 reveal-text">Management</h3>
+            <p class="reveal-text">
+                Midwives must inform the doctor <strong>immediately</strong>! 🚨
+            </p>
+            <p class="reveal-text">
+                While waiting:<br>
+                1️⃣ Observe vital signs every 15 minutes.<br>
+                2️⃣ Give an analgesic (painkiller) like Morphine 15mg I.M.<br>
+                3️⃣ Set up an I.V. with normal saline.<br>
+                4️⃣ Cross-match blood immediately for transfusion.
+            </p>
+            <p class="reveal-text">
+                The treatment is usually an immediate <strong>Laparotomy</strong>, and possibly a <strong>Hysterectomy</strong> (removing the womb).
+            </p>
+            <p class="reveal-text">
+                Sometimes, "Silent Ruptures" are only found during routine exploration of the uterus after delivery. If the bleeding is controlled, no treatment might be needed, but she must be watched closely for 48-72 hours.
+            </p>
+            <p class="reveal-text">
+                <strong>Important Advice:</strong> If she keeps her womb, she must avoid pregnancy for about 2 years. If she gets pregnant again, she must report to the hospital immediately. All future births <strong>must</strong> be by Elective Caesarean Section near term.
+            </p>
+        </div>
+
+        <!-- SPACER -->
+        <div class="h-24"></div>
+
+        <!-- TOPIC 3: CORD ISSUES -->
+        <div class="space-y-8">
+            <p class="reveal-text text-gray-500 italic">
+                Next, let’s look at complications involving the umbilical cord. We have two types: Cord Presentation and Cord Prolapse.
+            </p>
+
+            <h2 class="text-4xl mb-6 text-blue-400 reveal-text">3. Cord Presentation</h2>
+
+            <p class="reveal-text">
+                <span class="highlight">Definition:</span> Cord Presentation is when the umbilical cord lies <strong>in front</strong> of the presenting part (the baby's head) while the <span class="highlight">membranes are still intact</span>. 🥚
+            </p>
+            <p class="reveal-text">
+                The water bag hasn't broken yet, but the cord is in the dangerous position first.
+            </p>
+
+            <h3 class="text-2xl mt-12 mb-4 text-gray-400 reveal-text">Causes</h3>
+            <p class="reveal-text">
+                Why does the cord slip down? Usually because the baby's head isn't fitting snugly against the cervix. This leaves room for the cord to slip past.
+            </p>
+            <ul class="list-none space-y-4 reveal-text">
+                <li>🔹 Abnormal presentation (Breech, Face, Brow, Transverse lie).</li>
+                <li>🔹 Contracted pelvis (Flat pelvis/Platypelloid).</li>
+                <li>🔹 Low implantation of the placenta (Placenta Praevia).</li>
+                <li>🔹 Excessively long cord.</li>
+                <li>🔹 Premature rupture of membranes.</li>
+                <li>🔹 Grand multiparity (flabby, weak muscles).</li>
+                <li>🔹 Multiple pregnancy (twins often mean smaller babies).</li>
+                <li>🔹 Polyhydramnios (too much water, creating space).</li>
+                <li>🔹 Prematurity (head is too small to fill the birth canal).</li>
+            </ul>
+
+            <h3 class="text-2xl mt-12 mb-4 text-gray-400 reveal-text">Diagnosis & Management</h3>
+            <p class="reveal-text">
+                You will feel the cord <strong>pulsating</strong> during a vaginal examination, behind the intact membranes.
+            </p>
+            <p class="reveal-text">
+                <strong>Action Plan:</strong><br>
+                Most importantly: <span class="warning">Prevent rupture of the membranes!</span> If they break, the cord will be compressed. Arrange for immediate medical aid.
+            </p>
+            <p class="reveal-text">
+                Elevate the foot of the bed or put the patient in a position to take pressure off the cervix (we will discuss positions in a moment). Reassure her, but prepare for an emergency C-section if the cord is pulsating.
+            </p>
+            <p class="reveal-text">
+                The prognosis isn't good—it carries 50% mortality.
+            </p>
+        </div>
+
+        <!-- SPACER -->
+        <div class="h-24"></div>
+
+        <!-- TOPIC 4: CORD PROLAPSE -->
+        <div class="space-y-8">
+            <h2 class="text-4xl mb-6 text-blue-400 reveal-text">4. Cord Prolapse</h2>
+
+            <p class="reveal-text">
+                At this point, it’s important to consider the more severe version: <span class="highlight">Cord Prolapse</span>.
+            </p>
+            <p class="reveal-text">
+                <span class="highlight">Definition:</span> This is when the cord lies in front of the presenting part and the <span class="warning">membranes are RUPTURED</span>. 💦
+            </p>
+            <p class="reveal-text">
+                The causes are exactly the same as for Cord Presentation.
+            </p>
+
+            <h3 class="text-2xl mt-12 mb-4 text-gray-400 reveal-text">Diagnosis</h3>
+            <p class="reveal-text">
+                Diagnosis is made when the cervix is at least 2cm dilated. The cord may be felt inside the vagina or seen lying outside the vulva.
+            </p>
+            <p class="reveal-text">
+                👀 <strong>Critical Midwife Note:</strong> Make sure you don't mistake your own thumb's pulse for the cord's pulse! If in doubt, hold the cord between two fingers or press it against the baby to check.
+            </p>
+            <p class="reveal-text">
+                Also, listen to the fetal heart. If the vessels are compressed, the heart rate might be rapid, slow, or irregular.
+            </p>
+
+            <h3 class="text-2xl mt-12 mb-4 text-gray-400 reveal-text">Management</h3>
+            <p class="reveal-text">
+                This depends on if the baby is alive and how dilated the cervix is.
+            </p>
+            <p class="reveal-text">
+                <strong>Step 1: Positioning</strong><br>
+                Get gravity to help you! Put the patient in the <span class="highlight">Knee-Chest position (Genu-pectoral)</span> or <span class="highlight">Sim’s Lateral position</span> with pillows under her hips. This raises the pelvis higher than the chest, causing the baby to slide back and off the cord. Or, simply raise the foot of the bed. 🛏️
+            </p>
+            <p class="reveal-text">
+                <strong>Step 2: Protect the Cord</strong><br>
+                If the cord is outside, prevent spasm (from the cold air) by wrapping it in sterile gauze soaked in warm saline. Try to gently replace it if possible, but be careful.
+            </p>
+            <p class="reveal-text">
+                <strong>Step 3: Delivery</strong><br>
+                If in the 1st stage of labour ➡️ <strong>Caesarean Section</strong> immediately if the cord is pulsating.<br>
+                If in the 2nd stage (fully dilated) ➡️ Give episiotomy and deliver rapidly by fundal pressure or Forceps if a doctor is there.
+            </p>
+            <p class="reveal-text">
+                Make sure the woman does <strong>not</strong> walk around!
+            </p>
+
+            <h3 class="text-2xl mt-12 mb-4 text-gray-400 reveal-text">Management in Districts</h3>
+            <p class="reveal-text">
+                If you are in a remote area:
+            </p>
+            <p class="reveal-text">
+                1️⃣ Give emergency treatment (positioning).<br>
+                2️⃣ Arrange transfer to the nearest hospital.<br>
+                3️⃣ Keep the patient in a position that prevents compression during the journey.<br>
+                4️⃣ A sterile gloved hand can be used to hold the baby's head up off the cord during the ride.<br>
+                5️⃣ Monitor the baby. As long as the cord pulses, the baby can survive even for hours.
+            </p>
+        </div>
+
+        <!-- SPACER -->
+        <div class="h-24"></div>
+
+        <!-- TOPIC 5: MATERNAL AND FETAL DISTRESS (NEW ADDITION) -->
+        <div class="space-y-8">
+            <h2 class="text-4xl mb-6 text-blue-400 reveal-text">5. Maternal and Fetal Distress</h2>
+            
+            <p class="reveal-text">
+                Okay, let’s now move on to understanding <span class="highlight">Distress</span>—both for the mother and the baby.
+            </p>
+
+            <h3 class="text-2xl mt-8 mb-4 text-gray-400 reveal-text">A. Maternal Distress</h3>
+            
+            <p class="reveal-text">
+                First, let's talk about the mother. Maternal distress refers to <span class="warning">maternal exhaustion</span>. 
+            </p>
+            <p class="reveal-text">
+                To be brutally honest, this does not occur in good midwifery practice. If you are managing the labour well, the mother shouldn't get to this point. It is usually associated with <strong>Prolonged labour</strong>, <strong>Starvation</strong>, and <strong>Prolonged dehydration</strong>.
+            </p>
+
+            <p class="reveal-text text-xl text-yellow-500 font-bold mb-2">Signs of Maternal Distress 🤒</p>
+            <ul class="list-none space-y-4 reveal-text">
+                <li>🌡️ <strong>Pulse:</strong> Increased rate (90 - 120 beats per minute or more).</li>
+                <li>🌡️ <strong>Temperature:</strong> Rises to 37.2°C or more.</li>
+                <li>🫁 <strong>Respiration:</strong> Increases to 24 breaths per minute or more.</li>
+                <li>💧 <strong>Dehydration:</strong> Furred tongue, dry skin, and the presence of acetone in breath and urine (that sweet, fruity smell).</li>
+                <li>🤢 <strong>Gastrointestinal:</strong> Distension of the bowel with gas and vomiting may occur.</li>
+                <li>😰 <strong>General appearance:</strong> The patient looks ill, worried, and anxious. She will be restless, weak, and sweating.</li>
+            </ul>
+            
+            <p class="reveal-text">
+                <span class="highlight">Important Rule:</span> All these signs must not be allowed to be present in a woman before you interfere. Do not wait for them all to appear!
+            </p>
+
+            <p class="reveal-text text-xl text-yellow-500 font-bold mb-2">Management</p>
+            <p class="reveal-text">
+                1️⃣ Inform the Doctor immediately.<br>
+                2️⃣ Ensure adequate rest and sedation for the mother.<br>
+                3️⃣ Avoid prolonged labour.<br>
+                4️⃣ Set up an I.V. drip: Start with <strong>20mls of 50% Dextrose</strong> (for instant energy), followed by <strong>5-10% Dextrose</strong> to correct dehydration and ketosis.<br>
+                5️⃣ <strong>Termination of labour:</strong> If she is in the 1st stage, prepare for Caesarean Section. If she is in the 2nd stage, perform an Episiotomy to speed up delivery.
+            </p>
+
+            <h3 class="text-2xl mt-12 mb-4 text-gray-400 reveal-text">B. Fetal Distress</h3>
+            
+            <p class="reveal-text">
+                Now, let's look at the baby. Fetal Distress refers to <span class="warning">fetal hypoxia in-utero</span> (lack of oxygen in the womb).
+            </p>
+            <p class="reveal-text">
+                It occurs when there is interference with the supply of oxygen to the fetus. 🩸
+            </p>
+
+            <p class="reveal-text text-xl text-yellow-500 font-bold mb-2">Conditions Predisposing to Fetal Distress</p>
+            <ul class="list-none space-y-4 reveal-text">
+                <li>🔹 <strong>Maternal Conditions:</strong> Pre-eclampsia, Eclampsia, severe hypertension, chronic nephritis, chronic pyelonephritis, and Diabetes. These conditions lead to <em>placental insufficiency</em> (the placenta stops working well).</li>
+                <li>🔹 Severe Anaemia in pregnancy.</li>
+                <li>🔹 Abnormal uterine actions (e.g., hypertonic type—too strong contractions).</li>
+                <li>🔹 Prolonged labour.</li>
+                <li>🔹 APH (Ante-Partum Hemorrhage) due to premature separation of the placenta.</li>
+                <li>🔹 Prolapse of the cord or compression.</li>
+                <li>🔹 True knots in the umbilical cord.</li>
+                <li>🔹 Prematurity.</li>
+                <li>🔹 Post maturity (placenta starts to degenerate/age).</li>
+                <li>🔹 Congenital fetal abnormalities.</li>
+            </ul>
+
+            <p class="reveal-text text-xl text-yellow-500 font-bold mb-2 mt-8">Diagnosis</p>
+            <p class="reveal-text">
+                How do we catch this?
+            </p>
+            <ul class="list-none space-y-4 reveal-text">
+                <li>💓 <strong>Heart Rate Increase:</strong> An increase of 20 beats is an early sign of mild hypoxia. A rate of over <strong>160 beats</strong> should cause concern.</li>
+                <li>📉 <strong>Slow Heart Rate:</strong> This is a sign of <strong>severe hypoxia</strong>.</li>
+                <li>〰️ <strong>Irregular Heart Rate.</strong></li>
+                <li>🟢 <strong>Passage of Meconium:</strong> If the baby poops in the womb (meconium) in a cephalic (head-first) presentation, this is a distress signal.</li>
+                <li>💉 <strong>Fetal blood sampling.</strong></li>
+            </ul>
+
+            <p class="reveal-text text-xl text-yellow-500 font-bold mb-2 mt-8">Management & Prophylaxis</p>
+            <p class="reveal-text">
+                Prevention is key! Good screening of all pregnant women is essential. Any complicated case should have a hospital bed.
+            </p>
+            <p class="reveal-text">
+                <strong>Action Steps:</strong><br>
+                1️⃣ All women with a high head should be on bed rest.<br>
+                2️⃣ Frequent observation of Fetal Heart (FH) in susceptible cases.<br>
+                3️⃣ Inform the Doctor and tell the woman to <strong>lie on one side</strong> (to improve blood flow).<br>
+                4️⃣ <strong>Stop any oxytocic drug</strong> immediately.<br>
+                5️⃣ Give Oxygen (O2) to the mother.<br>
+                6️⃣ Immediate delivery (via C/S, Episiotomy, or Forceps).<br>
+                7️⃣ Notify the Paediatrician and get the <strong>resuscitation tray</strong> ready.
+            </p>
+
+            <p class="reveal-text">
+                <span class="warning">Complications:</span> If we don't act, the baby risks Asphyxia, Stillbirth, Mental retardation, or Spastic paralysis. 😢
+            </p>
+        </div>
+
+        <!-- SPACER -->
+        <div class="h-24"></div>
+
+        <!-- TOPIC 6: OBSTETRIC SHOCK (NEW ADDITION) -->
+        <div class="space-y-8">
+            <h2 class="text-4xl mb-6 text-blue-400 reveal-text">6. Obstetric Shock</h2>
+            
+            <p class="reveal-text">
+                Next, we’ll look at <span class="highlight">Obstetric Shock</span>.
+            </p>
+            <p class="reveal-text">
+                Shock is a collapse mostly due to <span class="highlight">circulatory failure</span>. In obstetrics, it doesn't differ much from surgical shock, but the causes can be specific to pregnancy.
+            </p>
+
+            <h3 class="text-2xl mt-8 mb-4 text-gray-400 reveal-text">Causes</h3>
+            <p class="reveal-text">
+                In most cases, shock is caused by more than one factor (e.g., hemorrhage + trauma + anesthesia).
+            </p>
+            <ul class="list-none space-y-4 reveal-text">
+                <li>🩸 <strong>Hemorrhage:</strong> Especially when accompanied by trauma.</li>
+                <li>😴 <strong>Anesthesia:</strong> Prolonged or severe anesthesia.</li>
+                <li>😖 <strong>Severe Pain:</strong> Associated with manual removal of the placenta, difficult labour, forceful dilatation of the cervix, or difficult instrumental delivery.</li>
+                <li>💥 <strong>Physical Trauma:</strong> Internal version, Rupture of uterus, Inversion of uterus.</li>
+                <li>🩹 <strong>Other internal issues:</strong> Concealed accidental hemorrhage, Pulmonary embolism.</li>
+                <li>🧪 <strong>Amniotic fluid embolism:</strong> Leads to Intravascular coagulation.</li>
+                <li>💉 <strong>Blood Transfusion Reaction:</strong> Incompatible blood.</li>
+                <li>🦠 <strong>Severe Infection:</strong> Clostridia or gram-negative enteric bacteria.</li>
+                <li>💨 <strong>Air Embolism:</strong> Very rare.</li>
+                <li>😨 <strong>Neurogenic:</strong> Purely due to fear.</li>
+                <li>👶 <strong>Sudden Pressure Reduction:</strong> Following the delivery of twins (intra-abdominal pressure drops too fast).</li>
+            </ul>
+
+            <h3 class="text-2xl mt-8 mb-4 text-gray-400 reveal-text">Signs & Symptoms</h3>
+            <p class="reveal-text">
+                Watch out for these warning signs:
+            </p>
+            <ul class="list-none space-y-4 reveal-text">
+                <li>📉 <strong>Pulse:</strong> Rapid and thready (90 beats & above).</li>
+                <li>📉 <strong>Blood Pressure:</strong> Systolic below 90 calls for alarm! 🚨</li>
+                <li>👻 <strong>Appearance:</strong> Increased pallor of the skin, cold sweat, cyanosis (turning blue).</li>
+                <li>🌡️ <strong>Temperature:</strong> Subnormal (low).</li>
+                <li>🫁 <strong>Respiration:</strong> Deep and sighing.</li>
+                <li>🧠 <strong>Mental State:</strong> Restlessness, complaints of thirst or faintness, and may lose consciousness.</li>
+            </ul>
+
+            <h3 class="text-2xl mt-8 mb-4 text-gray-400 reveal-text">Management</h3>
+            <p class="reveal-text">
+                <strong>Call the Doctor at the first sign of a rising pulse rate!</strong> Urgent resuscitative treatment is needed.
+            </p>
+            
+            <p class="reveal-text text-xl text-yellow-500 font-bold mb-2">Principles of Treatment</p>
+            <p class="reveal-text">
+                1️⃣ <strong>Fluids:</strong> The collapse is due to circulatory failure, so we must increase blood volume. Use ABO-compatible blood and Rhesus type. Plasma may be used. Saline or Dextrose can be set up temporarily.<br>
+                2️⃣ <strong>Positioning:</strong> Raise the foot of the bed to maintain circulation to vital organs (brain/heart).<br>
+                3️⃣ <strong>Oxygen:</strong> Give by mask at a rate of 1–2 litres/minute.<br>
+                4️⃣ <strong>Rest:</strong> Give Morphine to relieve pain.<br>
+                5️⃣ <strong>Environment:</strong> Keep the patient as quiet and undisturbed as possible.<br>
+                6️⃣ <strong>Medication:</strong> Cortisone or Noradrenaline are sometimes effective in adrenal failure, but use caution as they cause severe vasoconstriction (tightening vessels) which might decrease venous return further.<br>
+                7️⃣ <strong>Stimulants:</strong> Coramine (2mls) may be given intramuscularly.
+            </p>
+
+            <p class="reveal-text border-l-4 border-yellow-500 pl-4">
+                ❄️ <span class="warning">Crucial Note:</span> <strong>Avoid warming the patient actively.</strong> Cold skin constricts the arterioles, directing the little blood available to the heart and brain. Warming the skin might reverse this natural compensatory mechanism and make things worse!
+            </p>
+        </div>
+
+        <!-- SPACER -->
+        <div class="h-24"></div>
+
+        <!-- TOPIC 7: SPECIFIC SYNDROMES (NEW ADDITION) -->
+        <div class="space-y-8">
+            <h2 class="text-4xl mb-6 text-blue-400 reveal-text">7. Specific Emergency Syndromes</h2>
+            
+            <p class="reveal-text">
+                At this point, it is important to consider three specific, highly dangerous conditions.
+            </p>
+
+            <h3 class="text-2xl mt-8 mb-4 text-gray-400 reveal-text">A. Mendelson’s Syndrome</h3>
+            <p class="reveal-text">
+                (Also known as Pulmonary Acid Aspiration Syndrome).
+            </p>
+            <p class="reveal-text">
+                This is a significant cause of obstetric anesthetic death. It occurs due to the <span class="warning">inhalation of vomited or regurgitated gastric juice</span>. Since gastric juice is highly irritating to the lungs, it produces bronchospasms, dyspnoea, cyanosis, and pulmonary oedema. Death may occur in hours or days.
+            </p>
+            <p class="reveal-text">
+                Note: It can occur even when no food has been taken for many hours.
+            </p>
+            
+            <p class="reveal-text font-bold text-blue-300">Treatment & Prophylaxis:</p>
+            <p class="reveal-text">
+                To prevent this, we give <strong>15mls Mist Magnesium Trisilicate</strong> every 2 hours during labour and less than 30 minutes prior to General Anesthesia to reduce stomach acidity. A pre-anesthetic antacid (20mls of 0.3 molar sodium citrate) is also recommended.
+            </p>
+            <p class="reveal-text">
+                <strong>Active Treatment:</strong><br>
+                1. Lower the head of the bed.<br>
+                2. Apply cricoid pressure.<br>
+                3. Clear the airways by suctioning.<br>
+                4. Give Oxygen, Steroids, and Aminophylline for relief of bronchial spasm.<br>
+                5. Administer I.V. glucose and Antibiotic therapy.
+            </p>
+
+            <h3 class="text-2xl mt-12 mb-4 text-gray-400 reveal-text">B. Amniotic Fluid Embolism</h3>
+            <p class="reveal-text">
+                This is a terrifying emergency with an <span class="warning">80% mortality rate</span>. ☠️
+            </p>
+            <p class="reveal-text">
+                It usually occurs toward the end of the 1st stage of labour that has apparently been normal. It is characterized by rapid, strong, tumultuous contractions, and the membranes are usually ruptured.
+            </p>
+            <p class="reveal-text">
+                <strong>Predisposing Factors:</strong> Administration of Oxytocin, or age over 35 years.
+            </p>
+            <p class="reveal-text">
+                <strong>Pathophysiology:</strong> Amniotic fluid, which is high in thromboplastin, is forced into the maternal circulation. This gives rise to blood coagulation disorders (e.g., hypofibrinogenemia).
+            </p>
+            <p class="reveal-text">
+                <strong>Signs:</strong> Respiratory distress of sudden onset, severe dyspnoea, sudden collapse, cyanosis, pulmonary oedema, hypotension, and tachycardia.
+            </p>
+            <p class="reveal-text">
+                <strong>Treatment:</strong> Give Oxygen. Give Aminophylline slowly to reduce bronchial spasm. Use anesthesia to dampen the titanic uterine contractions. Transfuse fresh blood slowly. Perform Forceps delivery. Rectify the clotting defect to prevent uncontrollable hemorrhage.
+            </p>
+
+            <h3 class="text-2xl mt-12 mb-4 text-gray-400 reveal-text">C. Endotoxic Shock</h3>
+            <p class="reveal-text">
+                (Bacterium shock). This is shock resulting from the release of endotoxins from gram-negative organisms, particularly <em>E. coli</em>.
+            </p>
+            <p class="reveal-text">
+                In obstetrics, this is most frequently associated with <span class="highlight">septic criminal abortion</span>. It results in severe septicemia which releases these toxins.
+            </p>
+            <p class="reveal-text">
+                <strong>Signs & Symptoms:</strong> Hypotension (proportional to blood loss), Tachycardia, Cyanosis, Cold/moist skin. <span class="warning">Oliguria</span> (low urine output) is a serious sign. Mental confusion and coma are terminal manifestations.
+            </p>
+            <p class="reveal-text">
+                <strong>Treatment:</strong> Take Blood culture, Urine culture, Cervical swabs, and Throat swabs. Administer heavy doses of Antibiotics. Start Intravenous infusion. Monitor electrolyte balance and urinary output. Give Corticosteroids to combat circulatory failure and monitor the Central Nervous System.
+            </p>
+
+            <h3 class="text-2xl mt-12 mb-4 text-gray-400 reveal-text">D. Haemorrhage</h3>
+            <p class="reveal-text">
+                For Hypovolaemic shock due to hemorrhage, please refer to the notes on Ante-partum hemorrhage for detail.
+            </p>
+        </div>
+
+        <!-- SPACER -->
+        <div class="h-24"></div>
+
+        <!-- VIP SECTION (Continuous Flow) -->
+        <div class="space-y-6 mt-16 pb-32 border-t border-gray-800 pt-10 reveal-text">
+            <p class="text-yellow-400 text-xl italic font-bold">
+                Before we wrap up...
+            </p>
+            <p>
+                Join our VIP if you're yet to, for more study materials and other bonuses (worth #115,000). 🎁
+            </p>
+            <p>
+                For more details click below
+            </p>
+            <p class="text-center text-3xl">👇</p>
+            
+            <div class="flex justify-center mt-6">
+                <a href="https://tinyurl.com/2dbtvx2b" target="_blank" class="vip-btn inline-block bg-blue-600 hover:bg-blue-500 text-white font-bold py-4 px-12 rounded-full text-xl transition-all duration-300">
+                    Click Here
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Script for Interactions -->
+    <script>
+        // 1. Scroll Progress Bar Logic
+        window.onscroll = function() {
+            let winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            let height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            let scrolled = (winScroll / height) * 100;
+            document.getElementById("progress-bar").style.width = scrolled + "%";
+        };
+
+        // 2. Intersection Observer for "Pop" effect
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    // Optional: Stop observing once revealed if you don't want it to hide again when scrolling up
+                    // observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        const elements = document.querySelectorAll('.reveal-text');
+        elements.forEach(el => observer.observe(el));
+    </script>
+</body>
+                  </html>
